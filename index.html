@@ -15,9 +15,9 @@
 <link rel="preload" as="image" href="avatar-poster.jpg" fetchpriority="high">
 <link rel="preload" as="font" type="font/woff2" href="https://fonts.gstatic.com/s/plusjakartasans/v12/LDIoaomQNQcsA88c7O9yZ4KMCoOg4Ko20yw.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2" crossorigin>
-<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
-<noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet"></noscript>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=optional">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=optional" rel="stylesheet" media="print" onload="this.media='all'">
+<noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=optional" rel="stylesheet"></noscript>
 <style>
   :root{
     --bg:#fdfcf9; --ink:#16130e; --muted:#5f594c; --line:#eee7d8;
@@ -793,6 +793,6 @@
   }
 </script>
 <script data-goatcounter="https://mursman.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
-<script>window.addEventListener('load',function(){var v=document.querySelector('.tile-photo video');if(v&&v.dataset.src){v.src=v.dataset.src;if(v.play)v.play();}});</script>
+<script>window.addEventListener('load',function(){var v=document.querySelector('.tile-photo video');if(v&&v.dataset.src){v.src=v.dataset.src;var pr=v.play&&v.play();if(pr&&pr.catch)pr.catch(function(){});}});</script>
 </body>
 </html>
